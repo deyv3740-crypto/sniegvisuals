@@ -1,0 +1,11 @@
+{
+  "key.xmassnow.open_gui": "Ustawienia śniegu",
+  "category.xmassnow": "Świąteczny śnieg",
+  "screen.xmassnow.title": "Świąteczny śnieg",
+  "screen.xmassnow.on": "Śnieg: WŁĄCZONY",
+  "screen.xmassnow.off": "Śnieg: WYŁĄCZONY",
+  "screen.xmassnow.amount": "Ilość śniegu",
+  "screen.xmassnow.low": "Mało",
+  "screen.xmassnow.medium": "Średnio",
+  "screen.xmassnow.high": "Dużo"
+}

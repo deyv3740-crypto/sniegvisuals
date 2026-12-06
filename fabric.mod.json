@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "xmassnow",
+  "version": "${version}",
+  "name": "Swiateczny Snieg",
+  "description": "Spadajacy snieg wokol gracza. Klawisz [ (do zmiany w Opcje > Sterowanie > Klawisze) otwiera ustawienia: ilosc sniegu mało / srednio / duzo.",
+  "authors": [
+    "lsmitty white xmas"
+  ],
+  "license": "MIT",
+  "icon": "assets/xmassnow/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.xmas.snow.XmasSnowClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

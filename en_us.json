@@ -1,0 +1,11 @@
+{
+  "key.xmassnow.open_gui": "Snow settings",
+  "category.xmassnow": "Christmas Snow",
+  "screen.xmassnow.title": "Christmas Snow",
+  "screen.xmassnow.on": "Snow: ON",
+  "screen.xmassnow.off": "Snow: OFF",
+  "screen.xmassnow.amount": "Amount of snow",
+  "screen.xmassnow.low": "Little",
+  "screen.xmassnow.medium": "Medium",
+  "screen.xmassnow.high": "Lots"
+}
